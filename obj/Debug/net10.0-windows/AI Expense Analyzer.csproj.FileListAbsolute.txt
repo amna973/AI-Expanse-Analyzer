@@ -1,0 +1,16 @@
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AIExpenseAnalyzer.Form1.resources
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.csproj.GenerateResource.cache
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.AssemblyInfoInputs.cache
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.AssemblyInfo.cs
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.csproj.CoreCompileInputs.cache
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\bin\Debug\net10.0-windows\AI Expense Analyzer.exe
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\bin\Debug\net10.0-windows\AI Expense Analyzer.deps.json
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\bin\Debug\net10.0-windows\AI Expense Analyzer.runtimeconfig.json
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\bin\Debug\net10.0-windows\AI Expense Analyzer.dll
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\bin\Debug\net10.0-windows\AI Expense Analyzer.pdb
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.dll
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\refint\AI Expense Analyzer.dll
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.pdb
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\AI Expense Analyzer.genruntimeconfig.cache
+C:\Users\Amna Arooj\source\repos\AI Expense Analyzer\AI Expense Analyzer\obj\Debug\net10.0-windows\ref\AI Expense Analyzer.dll
